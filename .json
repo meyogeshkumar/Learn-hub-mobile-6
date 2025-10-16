@@ -1,0 +1,38 @@
+{
+  "assignment": {
+    "id": 1,
+    "title": "PHP 1 MARK TEST",
+    "description": "PHP BASIC QUESTION",
+    "totalMarks": 10,
+    "courseDetail": null,
+    "questions": [
+      {
+        "id": 1,
+        "assignment": null,
+        "questionText": "What does PHP stand for?"
+      },
+      {
+        "id": 2,
+        "assignment": null,
+        "questionText": "Which symbol is used to declare a variable in PHP?"
+      },
+      {
+        "id": 3,
+        "assignment": null,
+        "questionText": "Which of the following is the correct way to end a PHP statement?"
+      },
+      {
+        "id": 4,
+        "assignment": null,
+        "questionText": "Which function is used to output text in PHP?"
+      },
+      {
+        "id": 5,
+        "assignment": null,
+        "questionText": "Which of the following is a server-side scripting language?"
+      }
+    ],
+    "schedules": null
+  },
+  "existingSubmission": null
+}
